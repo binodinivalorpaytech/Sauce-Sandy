@@ -1,0 +1,8 @@
+pages\BaseTest.class
+stepdefinitions\LoginSteps.class
+pages\LoginPage.class
+utilities\hooks.class
+stepdefinitions\AddNewCust.class
+utilities\DriverFactory.class
+pages\AddNewCustomer.class
+runner\TestRunner.class
